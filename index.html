@@ -346,6 +346,58 @@
             </div>
         </div>
 
+        <!-- Slide 8: Core Geometric Thinking Tools -->
+        <div class="slide" data-time="300">
+            <div class="slide-header">
+                <div class="slide-title">🧭 核心思考工具：容斥原理 × 面積／體積守恆</div>
+                <div class="slide-badge">幾何解題雙核心工具</div>
+            </div>
+            <div style="background:#f7fafc; border:1px solid #cbd5e0; border-radius:8px; padding:8px 14px; margin-bottom:12px; text-align:center; font-weight:700; color:var(--primary); font-size:1.02rem;">
+                幾何解題中，「容斥原理」與「面積／體積守恆」是處理複雜圖形重疊與變形的兩大核心思考工具。
+            </div>
+            <div class="grid-2" style="grid-template-columns: 1fr 1fr; gap: 18px;">
+                <div class="card card-highlight" style="justify-content:flex-start; gap:8px;">
+                    <h3 style="color:var(--primary); font-size:1.25rem;">1. 容斥原理（排容原理）</h3>
+                    <p style="font-size:0.95rem; line-height:1.5;">
+                        容斥原理的核心精神是<span class="text-bold" style="color:var(--primary);">「先全部加起來，再把重複算的部分扣掉」</span>，目的是精準計算多個圖形重疊後的實際覆蓋面積。
+                    </p>
+                    <p style="font-size:0.92rem; line-height:1.5;">
+                        • <span class="text-bold" style="color:var(--primary);">基本概念：</span>當兩個圖形 A 和 B 部分重疊時，若直接將兩者面積相加，中間重疊的區域會被計算兩次，因此必須減去一次重疊面積。
+                    </p>
+                    <div style="background:#fff; padding:10px 14px; border-radius:8px; border:1.5px solid #bee3f8; margin:2px 0;">
+                        <div class="text-bold color-blue" style="font-size:0.9rem; margin-bottom:4px;">• 基本公式：</div>
+                        <div class="text-bold color-red" style="text-align:center; font-size:1.05rem;">
+                            總覆蓋面積 ＝ 面積(A) ＋ 面積(B) － 重疊面積(A ∩ B)
+                        </div>
+                    </div>
+                    <p style="font-size:0.92rem; line-height:1.5;">
+                        • <span class="text-bold" style="color:var(--primary);">幾何應用技巧：</span>遇到不規則的葉子形、月牙形或多重重疊陰影時，常透過「扇形面積 ＋ 三角形面積 － 正方形面積」等組合方式，利用加減抵銷來避開直接計算不規則邊界的困難。
+                    </p>
+                </div>
+
+                <div class="card card-green" style="justify-content:flex-start; gap:7px;">
+                    <h3 style="color:var(--accent); font-size:1.25rem;">2. 守恆（面積守恆 ／ 體積守恆）</h3>
+                    <p style="font-size:0.95rem; line-height:1.5;">
+                        守恆的核心精神是<span class="text-bold" style="color:var(--accent);">「圖形經過平移、旋轉、翻轉或等積變形後，總量保持不變」</span>，目的是將分散或扭曲的圖形重組為規則圖形。
+                    </p>
+                    <p style="font-size:0.92rem; line-height:1.48;">
+                        • <span class="text-bold" style="color:var(--accent);">基本概念：</span>不論圖形如何切割、移動或改變形狀，只要沒有增減部分，其總面積或總體積就不會改變。
+                    </p>
+                    <div style="font-size:0.9rem; line-height:1.46;">
+                        <p class="text-bold" style="color:var(--accent); margin-bottom:4px;">• 常見幾何變形手法：</p>
+                        <ul style="margin-left:18px; display:flex; flex-direction:column; gap:4px; list-style-type:circle;">
+                            <li><span class="text-bold" style="color:var(--primary);">割補與平移：</span>將凸出來的陰影部分剪下，平移或旋轉補到凹進去的空白處，拼成完整的長方形、圓形或扇形。</li>
+                            <li><span class="text-bold" style="color:var(--primary);">等積變形（拉窗簾原理）：</span>三角形在底邊固定、頂點沿著平行線移動時，因為「底」和「高」都沒變，面積保持守恆。</li>
+                            <li><span class="text-bold" style="color:var(--primary);">差不變原理：</span>兩個重疊圖形同時減去「共用的重疊部分」後，兩者剩下的空白或陰影區域面積差依然不變。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="formula-box" style="margin-top:10px; margin-bottom:0; background:#fff; border:1px solid #cbd5e0; border-left:5px solid var(--secondary); font-weight:normal; font-size:0.94rem; line-height:1.45;">
+                <span class="text-bold" style="color:var(--primary);">🔗 兩者的協作關係：</span>在面對複雜的幾何陰影問題時，通常會先用守恆的概念把零碎圖形拼湊成規則形狀，再透過容斥原理列出加減算式，就能輕鬆求出答案。
+            </div>
+        </div>
+
         <!-- Slide 8: Summary & Reflection -->
         <div class="slide" data-time="480">
             <div class="slide-header">
